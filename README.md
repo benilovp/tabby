@@ -1,6 +1,6 @@
 # Tabby
 
-A Chrome extension that stops duplicate tabs: when you open a page that is already open, Tabby closes the new tab and switches to the existing one. It has no backend and no tracking: about 70 lines of local JavaScript that never sends data anywhere.
+A Chrome extension that stops duplicate tabs: when a tab goes to a page that is already open, Tabby closes that tab and switches to the existing one. This applies to new tabs and to navigation inside a tab (links, back/forward). It has no backend and no tracking: about 50 lines of local JavaScript that never sends data anywhere.
 
 ## Install
 
